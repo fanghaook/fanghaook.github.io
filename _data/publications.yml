@@ -1,4 +1,12 @@
 main:
+  - title: "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models"
+    authors: <strong>Hao Fang</strong>, Mingzu Liu, Xiankai Lu, Xiaochun Cao, Runmin Cong
+    conference_short: Arxiv
+    conference: Arxiv, 2026.
+    pdf: https://arxiv.org/pdf/2612.13048
+    code: https://github.com/fanghaook/TCAP-plusplus
+    image: ./assets/img/TCAP++.png
+    
   - title: "Harmony in Diversity: Multi-domain Contrastive Policy Optimization for Large Reasoning Models"
     authors: Zongji Yu, Wenshui Luo, Yiliu Sun, <strong>Hao Fang</strong>, Runmin Cong, Chaochao Lu, Chen Gong
     conference_short: Arxiv
@@ -6,6 +14,12 @@ main:
     pdf: https://arxiv.org/pdf/2605.25443
     code: https://github.com/Maricalce/MCPO
     image: ./assets/img/MCPO.png
+
+  - title: "One Shot, One Kill: One-Shot Backdoor Attacks on Video Object Segmentation"
+    authors: Hao Fang, Runmin Cong, Baoyuan Wu, Sam Kwong
+    conference_short: TIFS
+    conference: IEEE Transactions on Information Forensics and Security <strong>(TIFS)</strong>, 2026.
+    image: ./assets/img/OSBA.png
     
   - title: "TCAP: Tri-Component Attention Profiling for Unsupervised Backdoor Detection in MLLM Fine-Tuning"
     authors: Mingzu Liu*, <strong>Hao Fang*</strong>, Runmin Cong (* Equal contribution)
