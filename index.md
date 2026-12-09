@@ -13,6 +13,7 @@ I am a Ph.D. student at School of Control Science and Engineering, Shandong Univ
 - **AI Safety:** Image and Video Segmentation, Multimodal LLMs, Embodied AI
 
 ## News
+- **[Dec. 2026]** Our paper about backdoor attack of VOS is accepted to TIFS.
 - **[Aug. 2026]** I join Ant Group as a Plan A talent program intern.
 - **[May. 2026]** Our paper about backdoor attack of MLLMs is accepted to ICML 2026.
 - **[Apr. 2026]** Our paper about video instance segmentation is accepted to IJCV.
@@ -52,6 +53,7 @@ I am a Ph.D. student at School of Control Science and Engineering, Shandong Univ
 <h4 style="margin:0 10px 0;">Conference Reviewers</h4>
 
 <ul style="margin:0 0 5px;">
+  <li><a href="https://iclr.cc/"><autocolor>International Conference on Learning Representations (ICLR) 2027</autocolor></a></li>
   <li><a href="https://2026.acmmm.org/"><autocolor>ACM International Conference on Multimedia (ACM MM) 2026</autocolor></a></li>
   <li><a href="https://eccv.ecva.net"><autocolor>European Conference on Computer Vision (ECCV) 2026</autocolor></a></li>
   <li><a href="https://icml.cc/Conferences/2026"><autocolor>International Conference on Machine Learning (ICML) 2026</autocolor></a></li>
@@ -64,9 +66,10 @@ I am a Ph.D. student at School of Control Science and Engineering, Shandong Univ
 <h4 style="margin:0 10px 0;">Journal Reviewers</h4>
 
 <ul style="margin:0 0 20px;">
-  <li><a href="https://www.sciencedirect.com/journal/pattern-recognition"><autocolor>Pattern recognition (PR)</autocolor></a></li>
+  <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34"><autocolor>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</autocolor></a></li>
   <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046"><autocolor>IEEE Transactions on Multimedia (TMM)</autocolor></a></li>
   <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=76"><autocolor>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</autocolor></a></li>
+  <li><a href="https://www.sciencedirect.com/journal/pattern-recognition"><autocolor>Pattern recognition (PR)</autocolor></a></li>
   <li><a href="https://www.sciencedirect.com/journal/computer-vision-and-image-understanding"><autocolor>Computer Vision and Image Understanding (CVIU)</autocolor></a></li>
   <li><a href="https://www.sciencedirect.com/journal/neurocomputing"><autocolor>Neurocomputing</autocolor></a></li>
   <li><a href="https://ietresearch.onlinelibrary.wiley.com/journal/24682322"><autocolor>CAAI Transactions on Intelligence Technology (CIT)</autocolor></a></li>
