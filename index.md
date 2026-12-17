@@ -13,6 +13,7 @@ I am a Ph.D. student at School of Control Science and Engineering, Shandong Univ
 - **AI Safety:** Image and Video Segmentation, Multimodal LLMs, Embodied AI
 
 ## News
+- **[Dec. 2026]** Our paper about underwater instance segmentation is accepted to TPAMI.
 - **[Dec. 2026]** Our paper about backdoor attack of VOS is accepted to TIFS.
 - **[Aug. 2026]** I join Ant Group as a Plan A talent program intern.
 - **[May. 2026]** Our paper about backdoor attack of MLLMs is accepted to ICML 2026.
