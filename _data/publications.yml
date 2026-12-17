@@ -14,6 +14,13 @@ main:
     pdf: https://arxiv.org/pdf/2605.25443
     code: https://github.com/Maricalce/MCPO
     image: ./assets/img/MCPO.png
+    
+  - title: "UIS-Mamba++: Iterative Graph Scan and Hidden State Modulation for Robust Underwater Instance Segmentation"
+    authors: Zongji Yu*, <strong>Hao Fang*</strong>, Zhiyang Chen, Sam Kwong, Runmin Cong (* Equal contribution)
+    conference_short: TPAMI
+    conference: IEEE Transactions on Pattern Analysis and Machine Intelligence <strong>(TPAMI)</strong>, 2026.
+    code: https://github.com/Maricalce/UIS-Mamba-PP
+    image: ./assets/img/UIS-Mamba++.png
 
   - title: "One Shot, One Kill: One-Shot Backdoor Attacks on Video Object Segmentation"
     authors: Hao Fang, Runmin Cong, Baoyuan Wu, Sam Kwong
@@ -47,7 +54,7 @@ main:
     image: ./assets/img/CSOD.png
 
   - title: "Underwater Image Segmentation Methods： A Survey"
-    authors: Hao Fang, Zongji Yu, Zhiyang Chen, Runmin Cong
+    authors: <strong>Hao Fang</strong>, Zongji Yu, Zhiyang Chen, Runmin Cong
     conference_short: JIG
     conference: Journal of Image and Graphics <strong>(JIG)</strong>, 2026.
     pdf: https://cjig.cn/zh/article/doi/10.11834/jig.250481
