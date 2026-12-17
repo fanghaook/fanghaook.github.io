@@ -23,7 +23,7 @@ main:
     image: ./assets/img/UIS-Mamba++.png
 
   - title: "One Shot, One Kill: One-Shot Backdoor Attacks on Video Object Segmentation"
-    authors: Hao Fang, Runmin Cong, Baoyuan Wu, Sam Kwong
+    authors: <strong>Hao Fang</strong>, Runmin Cong, Baoyuan Wu, Sam Kwong
     conference_short: TIFS
     conference: IEEE Transactions on Information Forensics and Security <strong>(TIFS)</strong>, 2026.
     pdf: https://ieeexplore.ieee.org/document/11844340
